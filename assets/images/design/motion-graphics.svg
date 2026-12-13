@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Motion graphics storyboard with keyframes and easing curve">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFE3E3"/>
+    </linearGradient>
+    <linearGradient id="dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#553636"/><stop offset="1" stop-color="#3D2626"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#3D2626" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <g font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif">
+
+  <!-- main preview -->
+  <g filter="url(#sh)">
+    <rect x="44" y="40" width="450" height="270" rx="22" fill="url(#dark)"/>
+  </g>
+  <!-- motion trails -->
+  <g fill="none" stroke="#E3C7A5" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round" opacity="0.8">
+    <path d="M110 250C170 110 250 110 318 190S410 270 450 130"/>
+  </g>
+  <circle cx="110" cy="250" r="9" fill="#FFE3E3" opacity="0.4"/>
+  <circle cx="184" cy="148" r="14" fill="#FFE3E3" opacity="0.55"/>
+  <circle cx="262" cy="148" r="19" fill="#E3C7A5" opacity="0.75"/>
+  <circle cx="330" cy="200" r="25" fill="#C08A5C"/>
+  <circle cx="330" cy="200" r="11" fill="#3D2626"/>
+  <rect x="404" y="88" width="62" height="62" rx="18" fill="#FFE3E3" transform="rotate(14 435 119)"/>
+  <rect x="420" y="104" width="30" height="30" rx="9" fill="#553636" transform="rotate(14 435 119)"/>
+  <rect x="68" y="74" width="132" height="14" rx="7" fill="#FFFFFF"/>
+  <rect x="68" y="98" width="86" height="9" rx="4.5" fill="#FFFFFF" opacity="0.55"/>
+  <!-- play bar -->
+  <rect x="68" y="278" width="402" height="5" rx="2.5" fill="#FFFFFF" opacity="0.25"/><rect x="68" y="278" width="214" height="5" rx="2.5" fill="#C08A5C"/>
+  <circle cx="282" cy="280.5" r="8" fill="#FFFFFF"/>
+  <circle cx="470" cy="68" r="22" fill="#FFFFFF" opacity="0.92"/><path d="M463 57l18 11-18 11z" fill="#3D2626"/>
+
+  <!-- easing curve card -->
+  <rect x="520" y="40" width="236" height="270" rx="22" fill="#FFFFFF" filter="url(#sh)"/>
+  <text x="542" y="72" font-size="12" font-weight="700" letter-spacing="1.8" fill="#3D2626">EASING</text>
+  <rect x="546" y="92" width="184" height="184" rx="14" fill="#FFF1F1"/>
+  <g stroke="#E8D5D5" stroke-width="1.2"><path d="M592 92V276M638 92V276M684 92V276M546 138H730M546 184H730M546 230H730"/></g>
+  <path d="M546 276C612 276 600 92 730 92" fill="none" stroke="#C08A5C" stroke-width="4" stroke-linecap="round"/>
+  <path d="M546 276L612 214M730 92L664 154" stroke="#3D2626" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <circle cx="546" cy="276" r="7" fill="#3D2626"/><circle cx="730" cy="92" r="7" fill="#3D2626"/>
+  <circle cx="612" cy="214" r="7" fill="#FFFFFF" stroke="#3D2626" stroke-width="2.5"/><circle cx="664" cy="154" r="7" fill="#FFFFFF" stroke="#3D2626" stroke-width="2.5"/>
+
+  <!-- storyboard frames -->
+  <g filter="url(#sh)">
+    <rect x="44" y="336" width="168" height="108" rx="16" fill="#FFFFFF"/>
+    <rect x="236" y="336" width="168" height="108" rx="16" fill="#FFFFFF"/>
+    <rect x="428" y="336" width="168" height="108" rx="16" fill="#FFFFFF"/>
+    <rect x="620" y="336" width="136" height="108" rx="16" fill="#FFFFFF"/>
+  </g>
+  <!-- f1 -->
+  <rect x="56" y="348" width="144" height="84" rx="10" fill="#FFE3E3"/><circle cx="86" cy="412" r="8" fill="#3D2626"/><rect x="104" y="388" width="72" height="9" rx="4.5" fill="#553636"/><rect x="104" y="404" width="50" height="7" rx="3.5" fill="#C08A5C"/>
+  <!-- f2 -->
+  <rect x="248" y="348" width="144" height="84" rx="10" fill="#FFF1F1"/><circle cx="296" cy="390" r="14" fill="#C08A5C"/><circle cx="296" cy="390" r="6" fill="#3D2626"/><rect x="326" y="378" width="48" height="9" rx="4.5" fill="#3D2626"/><rect x="326" y="394" width="34" height="7" rx="3.5" fill="#D9C2C2"/>
+  <!-- f3 -->
+  <rect x="440" y="348" width="144" height="84" rx="10" fill="#3D2626"/><rect x="464" y="372" width="96" height="36" rx="18" fill="#C08A5C"/><rect x="480" y="386" width="64" height="8" rx="4" fill="#FFFFFF"/>
+  <!-- f4 -->
+  <rect x="632" y="348" width="112" height="84" rx="10" fill="#E3C7A5"/><path d="M668 372l22 12l-22 12z" fill="#3D2626"/>
+  <!-- arrows -->
+  <g fill="#C08A5C"><path d="M219 390l10-6v12z"/><path d="M411 390l10-6v12z"/><path d="M603 390l10-6v12z"/></g>
+  <text x="56" y="466" font-size="11" font-weight="600" fill="#6B5757">00:00</text>
+  <text x="248" y="466" font-size="11" font-weight="600" fill="#6B5757">00:02</text>
+  <text x="440" y="466" font-size="11" font-weight="600" fill="#6B5757">00:04</text>
+  <text x="632" y="466" font-size="11" font-weight="600" fill="#6B5757">00:06</text>
+
+  <!-- keyframe timeline -->
+  <rect x="44" y="486" width="712" height="84" rx="18" fill="#FFFFFF" filter="url(#sh)"/>
+  <g stroke="#E8D5D5" stroke-width="1.2"><path d="M68 508H732M68 528H732M68 548H732"/></g>
+  <rect x="68" y="502" width="260" height="12" rx="6" fill="#553636"/>
+  <rect x="190" y="522" width="300" height="12" rx="6" fill="#C08A5C"/>
+  <rect x="330" y="542" width="330" height="12" rx="6" fill="#E3C7A5"/>
+  <g fill="#FFFFFF" stroke="#3D2626" stroke-width="2.2">
+    <path d="M68 508l6 6l-6 6l-6-6z"/><path d="M328 508l6 6l-6 6l-6-6z"/>
+    <path d="M190 528l6 6l-6 6l-6-6z"/><path d="M490 528l6 6l-6 6l-6-6z"/>
+    <path d="M330 548l6 6l-6 6l-6-6z"/><path d="M660 548l6 6l-6 6l-6-6z"/>
+  </g>
+  <rect x="402" y="494" width="3" height="68" fill="#3D2626"/><path d="M395 494h17l-8.5 10z" fill="#3D2626"/>
+  </g>
+</svg>
