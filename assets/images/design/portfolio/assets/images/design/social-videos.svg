@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Short vertical social videos with captions and timeline">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFE3E3"/>
+    </linearGradient>
+    <linearGradient id="v1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#553636"/><stop offset="1" stop-color="#3D2626"/>
+    </linearGradient>
+    <linearGradient id="v2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E3C7A5"/><stop offset="1" stop-color="#C08A5C"/>
+    </linearGradient>
+    <linearGradient id="v3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE3E3"/><stop offset="1" stop-color="#F2B8B8"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-10%" width="140%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#3D2626" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <g font-family="Poppins, 'Segoe UI', Helvetica, Arial, sans-serif">
+
+  <!-- timeline -->
+  <rect x="40" y="436" width="720" height="130" rx="20" fill="#FFFFFF" filter="url(#sh)"/>
+  <rect x="64" y="456" width="720" height="0" fill="none"/>
+  <g>
+    <rect x="64" y="458" width="688" height="12" rx="6" fill="#FFF1F1"/>
+    <g stroke="#D9C2C2" stroke-width="1.5">
+      <path d="M64 470v6M120 470v6M176 470v6M232 470v6M288 470v6M344 470v6M400 470v6M456 470v6M512 470v6M568 470v6M624 470v6M680 470v6M736 470v6"/>
+    </g>
+    <rect x="64" y="484" width="190" height="30" rx="8" fill="#553636"/>
+    <rect x="258" y="484" width="132" height="30" rx="8" fill="#C08A5C"/>
+    <rect x="394" y="484" width="168" height="30" rx="8" fill="#E3C7A5"/>
+    <rect x="566" y="484" width="186" height="30" rx="8" fill="#3D2626"/>
+    <rect x="64" y="520" width="326" height="24" rx="8" fill="#FFE3E3"/>
+    <rect x="394" y="520" width="358" height="24" rx="8" fill="#FFF1F1"/>
+    <path d="M160 520v-4M300 520v-4M460 520v-4M640 520v-4" stroke="#FFFFFF" stroke-width="0"/>
+    <rect x="398" y="448" width="3" height="104" fill="#3D2626"/>
+    <path d="M391 448h17l-8.5 11z" fill="#3D2626"/>
+  </g>
+
+  <!-- video 1 -->
+  <g filter="url(#sh)">
+    <rect x="52" y="40" width="204" height="372" rx="28" fill="url(#v1)"/>
+  </g>
+  <rect x="72" y="62" width="164" height="5" rx="2.5" fill="#FFFFFF" opacity="0.3"/><rect x="72" y="62" width="84" height="5" rx="2.5" fill="#FFFFFF"/>
+  <circle cx="86" cy="94" r="12" fill="#FFE3E3"/><rect x="106" y="87" width="60" height="7" rx="3.5" fill="#FFFFFF"/><rect x="106" y="99" width="38" height="6" rx="3" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="154" cy="226" r="62" fill="#FFFFFF" opacity="0.1"/>
+  <circle cx="154" cy="226" r="34" fill="#FFFFFF"/>
+  <path d="M146 210l26 16l-26 16z" fill="#3D2626"/>
+  <rect x="82" y="320" width="144" height="26" rx="8" fill="#C08A5C"/><rect x="94" y="329" width="104" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="82" y="354" width="112" height="22" rx="8" fill="#FFE3E3"/><rect x="94" y="362" width="76" height="7" rx="3.5" fill="#3D2626"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M236 250c-8-5-8-13-3-13c2.5 0 3 2 3 3c0-1 .5-3 3-3c5 0 5 8-3 13z"/>
+    <path d="M230 284h12a4 4 0 0 1 0 9h-5l-4 4v-4h-3a4 4 0 0 1 0-9z"/>
+  </g>
+
+  <!-- video 2 -->
+  <g filter="url(#sh)">
+    <rect x="298" y="40" width="204" height="372" rx="28" fill="url(#v2)"/>
+  </g>
+  <rect x="318" y="62" width="164" height="5" rx="2.5" fill="#FFFFFF" opacity="0.4"/><rect x="318" y="62" width="122" height="5" rx="2.5" fill="#3D2626"/>
+  <circle cx="332" cy="94" r="12" fill="#3D2626"/><rect x="352" y="87" width="60" height="7" rx="3.5" fill="#3D2626"/><rect x="352" y="99" width="38" height="6" rx="3" fill="#3D2626" opacity="0.5"/>
+  <rect x="338" y="156" width="124" height="130" rx="18" fill="#FFFFFF" opacity="0.85"/>
+  <rect x="368" y="178" width="64" height="86" rx="16" fill="#553636"/><rect x="384" y="158" width="32" height="26" rx="7" fill="#3D2626"/>
+  <rect x="378" y="204" width="44" height="36" rx="5" fill="#FFF1F1"/>
+  <rect x="328" y="320" width="144" height="26" rx="8" fill="#3D2626"/><rect x="340" y="329" width="100" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="328" y="354" width="104" height="22" rx="8" fill="#FFFFFF"/><rect x="340" y="362" width="70" height="7" rx="3.5" fill="#3D2626"/>
+
+  <!-- video 3 -->
+  <g filter="url(#sh)">
+    <rect x="544" y="40" width="204" height="372" rx="28" fill="url(#v3)"/>
+  </g>
+  <rect x="564" y="62" width="164" height="5" rx="2.5" fill="#FFFFFF" opacity="0.6"/><rect x="564" y="62" width="48" height="5" rx="2.5" fill="#3D2626"/>
+  <circle cx="578" cy="94" r="12" fill="#553636"/><rect x="598" y="87" width="60" height="7" rx="3.5" fill="#3D2626"/><rect x="598" y="99" width="38" height="6" rx="3" fill="#3D2626" opacity="0.5"/>
+  <text x="646" y="206" font-size="58" font-weight="700" fill="#3D2626" text-anchor="middle">3 tips</text>
+  <text x="646" y="252" font-size="22" font-weight="600" fill="#553636" text-anchor="middle">in 15 seconds</text>
+  <rect x="598" y="280" width="96" height="36" rx="18" fill="#3D2626"/><path d="M638 291l16 7l-16 7z" fill="#FFFFFF"/>
+  <rect x="574" y="344" width="144" height="26" rx="8" fill="#FFFFFF"/><rect x="586" y="353" width="96" height="8" rx="4" fill="#3D2626"/>
+  <rect x="574" y="378" width="104" height="22" rx="8" fill="#FFFFFF" opacity="0.7"/>
+  </g>
+</svg>
